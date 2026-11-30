@@ -10,7 +10,7 @@ Hashes:
     Hash: 67e0711cd5659621ab9c74690bc9c665
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 21a9566a37e5d3aa62e6c001d6e50658
+    Hash: 20835ee18e6335b1a9b018c11e0a591b
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -153,4 +153,4 @@ SerializeReferenceClassIdentifiers: []
 Assets:
 - Assets/Scenes/Gameplay_FruitCut.unity
 Dependencies:
-- D:/AzeemSubhani/UnityProject/ASMR-WebGL/AssetBundles/WebGL/newbundle
+- D:/AzeemSubhani/UnityProject/ASMR_WebGL/AssetBundles/WebGL/newbundle
